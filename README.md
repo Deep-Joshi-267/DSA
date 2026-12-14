@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0977-squares-of-a-sorted-array](https://github.com/Deep-Joshi-267/DSA/tree/master/0977-squares-of-a-sorted-array) |
+| [2798-number-of-employees-who-met-the-target](https://github.com/Deep-Joshi-267/DSA/tree/master/2798-number-of-employees-who-met-the-target) |
 | [3024-type-of-triangle](https://github.com/Deep-Joshi-267/DSA/tree/master/3024-type-of-triangle) |
 ## Two Pointers
 |  |

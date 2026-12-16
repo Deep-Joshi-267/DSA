@@ -47,5 +47,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0771-jewels-and-stones](https://github.com/Deep-Joshi-267/DSA/tree/master/0771-jewels-and-stones) |
 | [1108-defanging-an-ip-address](https://github.com/Deep-Joshi-267/DSA/tree/master/1108-defanging-an-ip-address) |
+## Hash Table
+|  |
+| ------- |
+| [0771-jewels-and-stones](https://github.com/Deep-Joshi-267/DSA/tree/master/0771-jewels-and-stones) |
 <!---LeetCode Topics End-->

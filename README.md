@@ -56,8 +56,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/Deep-Joshi-267/DSA/tree/master/0771-jewels-and-stones) |
 | [1108-defanging-an-ip-address](https://github.com/Deep-Joshi-267/DSA/tree/master/1108-defanging-an-ip-address) |
 | [1678-goal-parser-interpretation](https://github.com/Deep-Joshi-267/DSA/tree/master/1678-goal-parser-interpretation) |
+| [2390-removing-stars-from-a-string](https://github.com/Deep-Joshi-267/DSA/tree/master/2390-removing-stars-from-a-string) |
 ## Hash Table
 |  |
 | ------- |
 | [0771-jewels-and-stones](https://github.com/Deep-Joshi-267/DSA/tree/master/0771-jewels-and-stones) |
+## Stack
+|  |
+| ------- |
+| [2390-removing-stars-from-a-string](https://github.com/Deep-Joshi-267/DSA/tree/master/2390-removing-stars-from-a-string) |
+## Simulation
+|  |
+| ------- |
+| [2390-removing-stars-from-a-string](https://github.com/Deep-Joshi-267/DSA/tree/master/2390-removing-stars-from-a-string) |
 <!---LeetCode Topics End-->

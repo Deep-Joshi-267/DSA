@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Deep-Joshi-267/DSA/tree/master/0509-fibonacci-number) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Deep-Joshi-267/DSA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Deep-Joshi-267/DSA/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2235-add-two-integers](https://github.com/Deep-Joshi-267/DSA/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/Deep-Joshi-267/DSA/tree/master/2469-convert-the-temperature) |
